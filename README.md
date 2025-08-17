@@ -1,2 +1,2 @@
 # anticheats
-anticheat
+anticheats
